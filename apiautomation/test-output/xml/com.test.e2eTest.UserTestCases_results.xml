@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="4"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="3.392">
+    <properties></properties>
+
+
+
+            <testcase
+                name="afterUpdateListUsers_TC_004"
+                time="1.712"
+                classname="com.test.e2eTest.UserTestCases">
+            </testcase>
+            <testcase
+                name="listUsers_TC_002"
+                time="0.457"
+                classname="com.test.e2eTest.UserTestCases">
+            </testcase>
+            <testcase
+                name="updateUser_TC_003"
+                time="0.464"
+                classname="com.test.e2eTest.UserTestCases">
+            </testcase>
+            <testcase
+                name="createUser_TC_001"
+                time="0.759"
+                classname="com.test.e2eTest.UserTestCases">
+            </testcase>
+</testsuite>

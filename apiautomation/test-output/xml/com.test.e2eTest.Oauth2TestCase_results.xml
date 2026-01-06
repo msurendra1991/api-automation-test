@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="2.291">
+    <properties></properties>
+
+
+
+            <testcase
+                name="getProtectedResource"
+                time="1.310"
+                classname="com.test.e2eTest.Oauth2TestCase">
+            </testcase>
+            <testcase
+                name="getAccessToken"
+                time="0.981"
+                classname="com.test.e2eTest.Oauth2TestCase">
+            </testcase>
+</testsuite>

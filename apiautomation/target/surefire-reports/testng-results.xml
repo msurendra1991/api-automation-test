@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="12" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-21T16:01:24 IST" name="Suite" finished-at="2025-11-21T16:01:34 IST" duration-ms="9999">
+    <groups>
+    </groups>
+    <test started-at="2025-11-21T16:01:24 IST" name="Test" finished-at="2025-11-21T16:01:34 IST" duration-ms="9999">
+      <class name="com.test.e2eTest.APIKeyAuthentication">
+        <test-method signature="restTest_001()[pri:0, instance:com.test.e2eTest.APIKeyAuthentication@dd8ba08]" started-at="2025-11-21T16:01:24 IST" name="restTest_001" finished-at="2025-11-21T16:01:25 IST" duration-ms="1774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- restTest_001 -->
+      </class> <!-- com.test.e2eTest.APIKeyAuthentication -->
+      <class name="com.test.e2eTest.BearerAuthorization">
+        <test-method signature="listUsers_TC_006()[pri:0, instance:com.test.e2eTest.BearerAuthorization@5158b42f]" started-at="2025-11-21T16:01:25 IST" name="listUsers_TC_006" finished-at="2025-11-21T16:01:26 IST" duration-ms="608" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ID 8256556 should exist in the response expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ID 8256556 should exist in the response expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.test.e2eTest.BearerAuthorization.listUsers_TC_006(BearerAuthorization.java:227)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- listUsers_TC_006 -->
+        <test-method signature="authorization_TC_001()[pri:1, instance:com.test.e2eTest.BearerAuthorization@5158b42f]" started-at="2025-11-21T16:01:26 IST" name="authorization_TC_001" finished-at="2025-11-21T16:01:27 IST" duration-ms="756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_001 -->
+        <test-method signature="authorization_TC_002()[pri:2, instance:com.test.e2eTest.BearerAuthorization@5158b42f]" started-at="2025-11-21T16:01:27 IST" name="authorization_TC_002" finished-at="2025-11-21T16:01:27 IST" duration-ms="579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_002 -->
+        <test-method signature="authorization_TC_003()[pri:3, instance:com.test.e2eTest.BearerAuthorization@5158b42f]" started-at="2025-11-21T16:01:27 IST" name="authorization_TC_003" finished-at="2025-11-21T16:01:28 IST" duration-ms="406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_003 -->
+        <test-method signature="authorization_TC_004()[pri:4, instance:com.test.e2eTest.BearerAuthorization@5158b42f]" started-at="2025-11-21T16:01:28 IST" name="authorization_TC_004" finished-at="2025-11-21T16:01:28 IST" duration-ms="595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_004 -->
+        <test-method signature="authorization_TC_005()[pri:5, instance:com.test.e2eTest.BearerAuthorization@5158b42f]" started-at="2025-11-21T16:01:28 IST" name="authorization_TC_005" finished-at="2025-11-21T16:01:29 IST" duration-ms="507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_005 -->
+      </class> <!-- com.test.e2eTest.BearerAuthorization -->
+      <class name="com.test.e2eTest.UserTestCases">
+        <test-method signature="afterUpdateListUsers_TC_004()[pri:0, instance:com.test.e2eTest.UserTestCases@72d1ad2e]" started-at="2025-11-21T16:01:32 IST" name="afterUpdateListUsers_TC_004" finished-at="2025-11-21T16:01:32 IST" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterUpdateListUsers_TC_004 -->
+        <test-method signature="createUser_TC_001()[pri:0, instance:com.test.e2eTest.UserTestCases@72d1ad2e]" started-at="2025-11-21T16:01:32 IST" name="createUser_TC_001" finished-at="2025-11-21T16:01:33 IST" duration-ms="404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser_TC_001 -->
+        <test-method signature="listUsers_TC_002()[pri:0, instance:com.test.e2eTest.UserTestCases@72d1ad2e]" started-at="2025-11-21T16:01:33 IST" name="listUsers_TC_002" finished-at="2025-11-21T16:01:33 IST" duration-ms="483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- listUsers_TC_002 -->
+        <test-method signature="updateUser_TC_003()[pri:0, instance:com.test.e2eTest.UserTestCases@72d1ad2e]" started-at="2025-11-21T16:01:33 IST" name="updateUser_TC_003" finished-at="2025-11-21T16:01:34 IST" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser_TC_003 -->
+      </class> <!-- com.test.e2eTest.UserTestCases -->
+      <class name="com.test.e2eTest.Oauth2TestCase">
+        <test-method signature="getAccessToken()[pri:1, instance:com.test.e2eTest.Oauth2TestCase@595b007d]" started-at="2025-11-21T16:01:29 IST" name="getAccessToken" finished-at="2025-11-21T16:01:30 IST" duration-ms="886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAccessToken -->
+        <test-method signature="getProtectedResource()[pri:2, instance:com.test.e2eTest.Oauth2TestCase@595b007d]" started-at="2025-11-21T16:01:30 IST" name="getProtectedResource" finished-at="2025-11-21T16:01:32 IST" duration-ms="1978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProtectedResource -->
+      </class> <!-- com.test.e2eTest.Oauth2TestCase -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

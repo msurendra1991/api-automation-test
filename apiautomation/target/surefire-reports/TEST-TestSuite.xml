@@ -1,0 +1,1572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="10.658" tests="13" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\surendra.mulumudi\eclipse-workspace\apiautomation\target\test-classes;C:\Users\surendra.mulumudi\eclipse-workspace\apiautomation\target\classes;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-junit\7.14.0\cucumber-junit-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\surendra.mulumudi\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\surendra.mulumudi\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\surendra.mulumudi\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\surendra.mulumudi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\surendra.mulumudi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\surendra.mulumudi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\surendra.mulumudi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\surendra.mulumudi\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\surendra.mulumudi\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\surendra.mulumudi\.m2\repository\org\testng\reportng\1.2.2\reportng-1.2.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\freemarker\freemarker\2.3.28\freemarker-2.3.28.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\inject\guice\7.0.0\guice-7.0.0.jar;C:\Users\surendra.mulumudi\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\surendra.mulumudi\.m2\repository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\guava\guava\31.0.1-jre\guava-31.0.1-jre.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\checkerframework\checker-qual\3.12.0\checker-qual-3.12.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\errorprone\error_prone_annotations\2.7.1\error_prone_annotations-2.7.1.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\j2objc\j2objc-annotations\1.3\j2objc-annotations-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17.0.2\bin"/>
+    <property name="sun.java.command" value="C:\Users\surendra.mulumudi\AppData\Local\Temp\surefire6846154703097596125\surefirebooter-20251121160123477_3.jar C:\Users\surendra.mulumudi\AppData\Local\Temp\surefire6846154703097596125 2025-11-21T16-01-23_303-jvmRun1 surefire-20251121160123477_1tmp surefire_0-20251121160123477_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\surendra.mulumudi\eclipse-workspace\apiautomation\target\test-classes;C:\Users\surendra.mulumudi\eclipse-workspace\apiautomation\target\classes;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\io\cucumber\cucumber-junit\7.14.0\cucumber-junit-7.14.0.jar;C:\Users\surendra.mulumudi\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\surendra.mulumudi\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\surendra.mulumudi\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\surendra.mulumudi\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\surendra.mulumudi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\surendra.mulumudi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\surendra.mulumudi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\surendra.mulumudi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\surendra.mulumudi\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\surendra.mulumudi\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\surendra.mulumudi\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\surendra.mulumudi\.m2\repository\org\testng\reportng\1.2.2\reportng-1.2.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\freemarker\freemarker\2.3.28\freemarker-2.3.28.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\inject\guice\7.0.0\guice-7.0.0.jar;C:\Users\surendra.mulumudi\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\surendra.mulumudi\.m2\repository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\guava\guava\31.0.1-jre\guava-31.0.1-jre.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\surendra.mulumudi\.m2\repository\org\checkerframework\checker-qual\3.12.0\checker-qual-3.12.0.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\errorprone\error_prone_annotations\2.7.1\error_prone_annotations-2.7.1.jar;C:\Users\surendra.mulumudi\.m2\repository\com\google\j2objc\j2objc-annotations\1.3\j2objc-annotations-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\surendra.mulumudi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2022-01-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17.0.2"/>
+    <property name="file.separator" value="\"/>
+    <property name="style.color" value="always"/>
+    <property name="basedir" value="C:\Users\surendra.mulumudi\eclipse-workspace\apiautomation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\surendra.mulumudi\AppData\Local\Temp\surefire6846154703097596125\surefirebooter-20251121160123477_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.2+8-86"/>
+    <property name="user.name" value="surendra.mulumudi"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\surendra.mulumudi\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\SUREND~1.MUL\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.2"/>
+    <property name="user.dir" value="C:\Users\surendra.mulumudi\eclipse-workspace\apiautomation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/surendra.mulumudi/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin/server;C:/Users/surendra.mulumudi/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\CheckPoint\Endpoint Security\Endpoint Common\bin;C:\Program Files\Java\jdk-17.0.2\bin;C:\Program Files\apache-maven-3.9.11\bin;C:\Users\surendra.mulumudi\AppData\Local\Microsoft\WindowsApps;C:\Users\surendra.mulumudi\AppData\Local\Programs\Git\cmd;C:\WINDOWS\system32;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.2+8-86"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="restTest_001" classname="com.test.e2eTest.APIKeyAuthentication" time="1.773">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=4c834f2c753226cb4953a66effe44611
+Proxy:			<none>
+Request params:	<none>
+Query params:	q=Delhi
+				appid=4c834f2c753226cb4953a66effe44611
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Fri, 21 Nov 2025 10:31:19 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 490
+Connection: keep-alive
+X-Cache-Key: /data/2.5/weather?q=delhi
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: GET, POST
+
+{
+    "coord": {
+        "lon": 77.2167,
+        "lat": 28.6667
+    },
+    "weather": [
+        {
+            "id": 721,
+            "main": "Haze",
+            "description": "haze",
+            "icon": "50d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 299.2,
+        "feels_like": 299.2,
+        "temp_min": 299.2,
+        "temp_max": 299.2,
+        "pressure": 1017,
+        "humidity": 38,
+        "sea_level": 1017,
+        "grnd_level": 991
+    },
+    "visibility": 2200,
+    "wind": {
+        "speed": 1.54,
+        "deg": 260
+    },
+    "clouds": {
+        "all": 0
+    },
+    "dt": 1763720445,
+    "sys": {
+        "type": 1,
+        "id": 9165,
+        "country": "IN",
+        "sunrise": 1763687922,
+        "sunset": 1763726134
+    },
+    "timezone": 19800,
+    "id": 1273294,
+    "name": "Delhi",
+    "cod": 200
+}
+Response {
+    "coord": {
+        "lon": 77.2167,
+        "lat": 28.6667
+    },
+    "weather": [
+        {
+            "id": 721,
+            "main": "Haze",
+            "description": "haze",
+            "icon": "50d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 299.2,
+        "feels_like": 299.2,
+        "temp_min": 299.2,
+        "temp_max": 299.2,
+        "pressure": 1017,
+        "humidity": 38,
+        "sea_level": 1017,
+        "grnd_level": 991
+    },
+    "visibility": 2200,
+    "wind": {
+        "speed": 1.54,
+        "deg": 260
+    },
+    "clouds": {
+        "all": 0
+    },
+    "dt": 1763720445,
+    "sys": {
+        "type": 1,
+        "id": 9165,
+        "country": "IN",
+        "sunrise": 1763687922,
+        "sunset": 1763726134
+    },
+    "timezone": 19800,
+    "id": 1273294,
+    "name": "Delhi",
+    "cod": 200
+}
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="listUsers_TC_006" classname="com.test.e2eTest.BearerAuthorization" time="0.612">
+    <failure message="ID 8256556 should exist in the response expected [true] but found [false]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: ID 8256556 should exist in the response expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.test.e2eTest.BearerAuthorization.listUsers_TC_006(BearerAuthorization.java:227)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 8e223bc180f0c5c1007b621a9ac4583eb7b283030a4ff093218b2308a96b0d1f
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Fri, 21 Nov 2025 10:31:20 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"1a9e546500c156e5de57cfa29661f64e"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-links-current: https://gorest.co.in/public/v2/users?page=1
+x-links-next: https://gorest.co.in/public/v2/users?page=2
+x-links-previous: 
+x-pagination-limit: 10
+x-pagination-page: 1
+x-pagination-pages: 308
+x-pagination-total: 3072
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 1
+x-request-id: 7b724557-a645-4406-9d85-75c1ce9ef61c
+x-runtime: 0.073257
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Wbv8W%2FItd7ksoQcA0cCrT39Hcwzm8m3MPOXpef7TVSyn5Z3srPIy8kEomaZwVIZ4o5zmyISF%2BBBE8GVndvnf9eiJTycM4H%2FvF9EySA%3D%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9a1f84526880fd24-SIN
+alt-svc: h3=":443"; ma=86400
+
+[
+    {
+        "id": 8258391,
+        "name": "John Dsouza",
+        "email": "John0.7166608640471421Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258390,
+        "name": "John Dsouza",
+        "email": "John0.14636070679277546Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258389,
+        "name": "John Dsouza",
+        "email": "John0.5704655718170702Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258388,
+        "name": "John Dsouza",
+        "email": "John0.6300265779569614Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258387,
+        "name": "John Dsouza",
+        "email": "John0.6112689219496736Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258383,
+        "name": "John Dsouza",
+        "email": "John0.015968152314624895Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258382,
+        "name": "John Dsouza",
+        "email": "John0.3287451637138781Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258381,
+        "name": "John Dsouza",
+        "email": "John0.3582592361150875Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258380,
+        "name": "John Dsouza",
+        "email": "John0.5894316669383282Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258379,
+        "name": "John Dsouza",
+        "email": "John0.7266578008172723Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
+User list Response ....:[
+    {
+        "id": 8258391,
+        "name": "John Dsouza",
+        "email": "John0.7166608640471421Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258390,
+        "name": "John Dsouza",
+        "email": "John0.14636070679277546Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258389,
+        "name": "John Dsouza",
+        "email": "John0.5704655718170702Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258388,
+        "name": "John Dsouza",
+        "email": "John0.6300265779569614Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258387,
+        "name": "John Dsouza",
+        "email": "John0.6112689219496736Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258383,
+        "name": "John Dsouza",
+        "email": "John0.015968152314624895Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258382,
+        "name": "John Dsouza",
+        "email": "John0.3287451637138781Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258381,
+        "name": "John Dsouza",
+        "email": "John0.3582592361150875Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258380,
+        "name": "John Dsouza",
+        "email": "John0.5894316669383282Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258379,
+        "name": "John Dsouza",
+        "email": "John0.7266578008172723Dsouza@gmail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
+]]></system-out>
+  </testcase>
+  <testcase name="authorization_TC_001" classname="com.test.e2eTest.BearerAuthorization" time="0.756">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 8e223bc180f0c5c1007b621a9ac4583eb7b283030a4ff093218b2308a96b0d1f
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.6149495223813758Dsouza@gmail.com",
+    "status": "active"
+}
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.6149495223813758Dsouza@gmail.com",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Fri, 21 Nov 2025 10:31:21 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 118
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"db3705e5299fca0468eb597c6eb31949"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8258400
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 89
+x-ratelimit-reset: 1
+x-request-id: 1e9d37a5-5a58-4cef-a662-57683a3b4291
+x-runtime: 0.072620
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JEGTRXsey%2BnwUipLgsfAWh%2FsCOsNXoeNOWQouXhUrvURo8hrh3MqDpS2Mj5M%2FM%2F1Ft3PvsgocVvn5a9xLbs0QJo0RQC8kk4ItLidXA%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9a1f84571e6afd88-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8258400,
+    "name": "John Dsouza",
+    "email": "John0.6149495223813758Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+Response ....:{
+    "id": 8258400,
+    "name": "John Dsouza",
+    "email": "John0.6149495223813758Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="authorization_TC_002" classname="com.test.e2eTest.BearerAuthorization" time="0.579">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 8e223bc180f0c5c1007b621a9ac4583eb7b283030a4ff093218b2308a96b0d1f
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.6745220220543368Dsouza@gmail.com",
+    "status": "active"
+}
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.6745220220543368Dsouza@gmail.com",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Fri, 21 Nov 2025 10:31:22 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 118
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"1326a9a40f25327c7b185a16ce55ea40"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8258401
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 89
+x-ratelimit-reset: 2
+x-request-id: acd7118a-aa35-4d76-abe6-ec6a1e14c7c8
+x-runtime: 0.074540
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RKdnmYmrN4HtBNH0rBlR86DuCf3lCpR0Wwbh8vk0VDwrP%2BvHxsm0y3o1pStpO42ELVeM9lVBuz908van6BM4PM%2BlesyqATBM6Vu8Kw%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9a1f845abffafe18-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8258401,
+    "name": "John Dsouza",
+    "email": "John0.6745220220543368Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+Response ....:{
+    "id": 8258401,
+    "name": "John Dsouza",
+    "email": "John0.6745220220543368Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="authorization_TC_003" classname="com.test.e2eTest.BearerAuthorization" time="0.406">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 8e223bc180f0c5c1007b621a9ac4583eb7b283030a4ff093218b2308a96b0d1f
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.14205714317453133Dsouza@gmail.com",
+    "status": "active"
+}
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.14205714317453133Dsouza@gmail.com",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Fri, 21 Nov 2025 10:31:22 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 119
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"e77a1902698eda1ce42baefcbdf93c67"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8258402
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 2
+x-request-id: 8d0f3499-ceee-468d-9947-5aa55ad231cf
+x-runtime: 0.074270
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=azOYay3U6YFoyYhmX9ay3sC4FVebASD6CVkBz6h5pn4D9NNbZmF3L5oxRSl%2F36kgRQZk7FYzfZA4Sc0U02PtLRCCGgadnf80Hpnm4Q%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9a1f845e19c7ff7f-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8258402,
+    "name": "John Dsouza",
+    "email": "John0.14205714317453133Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+Response ....:{
+    "id": 8258402,
+    "name": "John Dsouza",
+    "email": "John0.14205714317453133Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="authorization_TC_004" classname="com.test.e2eTest.BearerAuthorization" time="0.596">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 8e223bc180f0c5c1007b621a9ac4583eb7b283030a4ff093218b2308a96b0d1f
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.9315065122114263Dsouza@gmail.com",
+    "status": "active"
+}
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.9315065122114263Dsouza@gmail.com",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Fri, 21 Nov 2025 10:31:23 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 118
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"cbfcf0a89cbfc3b1359fb853b99c6986"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8258403
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 87
+x-ratelimit-reset: 3
+x-request-id: 564824e2-d289-4e1a-8227-569eb2a56fab
+x-runtime: 0.089083
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=SiGAUgv6%2FEi9RlDbWgbTep7qWMvh9%2B3Qv7OesZ1%2FJCpe5qr6HeK5bjG1bvLgx3wfzn1KbE9VVSA1ccBB4I3QZjznuI%2Fvsj55phrv9w%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9a1f8460ee07fd67-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8258403,
+    "name": "John Dsouza",
+    "email": "John0.9315065122114263Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+Response ....:{
+    "id": 8258403,
+    "name": "John Dsouza",
+    "email": "John0.9315065122114263Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="authorization_TC_005" classname="com.test.e2eTest.BearerAuthorization" time="0.507">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 8e223bc180f0c5c1007b621a9ac4583eb7b283030a4ff093218b2308a96b0d1f
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.4687862265220638Dsouza@gmail.com",
+    "status": "active"
+}
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Dsouza",
+    "gender": "male",
+    "email": "John0.4687862265220638Dsouza@gmail.com",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Fri, 21 Nov 2025 10:31:23 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 118
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"e59b9bbf7b52b17adeb3cf498d7c8f6a"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8258404
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 4
+x-request-id: 54936982-a5b8-45d0-ba06-2ff8fc93ee10
+x-runtime: 0.075722
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FvjVheZCyR3TAe9uYH%2FD2PMLFDJ3at4hop9osg%2FCWdI1fi2fWfBW8xztLjUPapH0rSYkA%2FKiMSGLpfwgpI%2FH3LzN%2BEPa942UMjsieg%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9a1f84647af86029-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8258404,
+    "name": "John Dsouza",
+    "email": "John0.4687862265220638Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+Response ....:{
+    "id": 8258404,
+    "name": "John Dsouza",
+    "email": "John0.4687862265220638Dsouza@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="getAccessToken" classname="com.test.e2eTest.Oauth2TestCase" time="0.886">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://api-m.sandbox.paypal.com/v1/oauth2/token
+Proxy:			<none>
+Request params:	grant_type=client_credentials
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Basic QWY1LXFGc3BTeE1vb01ydHlRUVp2bWxRR19nWDQ3ZE94ZFNDN1VXamFaQ2JqMUgwNHJUWnE2ZTY4WWdhMFZFVmZLZW9YbGN4VFQ2X1hZbW06RURYenpCcVJmMGxocnY5SkptdFRGVUdlV0tIWko2a2tvZ213bmtldnN3WDg0Z3lscG80VzUxY2hoN1dWWWxRRHU1VzA0RlM1MVhoX25DVTg=
+				Accept=*/*
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Connection: keep-alive
+Content-Type: application/json
+Server: nginx
+Access-Control-Expose-Headers: Server-Timing
+Cache-Control: max-age=0, no-cache, no-store, must-revalidate
+Paypal-Debug-Id: f851946025677
+Pragma: no-cache
+Server-Timing: traceparent;desc="00-0000000000000000000f851946025677-281a63ca21b9104a-01"
+X-Paypal-Token-Service: IAAS
+HTTP_X_PP_AZ_LOCATOR: ccg18.slc
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Accept-Ranges: none
+Via: 1.1 varnish, 1.1 varnish
+content-encoding: gzip
+Edge-Control: max-age=0
+Date: Fri, 21 Nov 2025 10:31:24 GMT
+X-Served-By: cache-qpg120084-QPG, cache-maa10249-MAA
+X-Cache: MISS, MISS
+X-Cache-Hits: 0, 0
+X-Timer: S1763721084.069862,VS0,VE696
+Vary: Accept-Encoding
+transfer-encoding: chunked
+
+{
+    "scope": "https://uri.paypal.com/services/payments/futurepayments https://uri.paypal.com/services/invoicing https://uri.paypal.com/services/vault/payment-tokens/read https://uri.paypal.com/services/disputes/read-buyer https://uri.paypal.com/services/payments/realtimepayment https://uri.paypal.com/services/disputes/update-seller https://uri.paypal.com/services/payments/payment/authcapture openid https://uri.paypal.com/services/disputes/read-seller Braintree:Vault https://uri.paypal.com/services/payments/refund https://api.paypal.com/v1/vault/credit-card https://api.paypal.com/v1/payments/.* https://uri.paypal.com/payments/payouts https://uri.paypal.com/services/vault/payment-tokens/readwrite https://api.paypal.com/v1/vault/credit-card/.* https://uri.paypal.com/services/subscriptions https://uri.paypal.com/services/applications/webhooks",
+    "access_token": "A21AAK2nb1xn3jUlt7hvuCFLHu9PgEkEbLr1q41cbRVI_qMaum1EWSLmMuNkvX9_BSo7c_ZAxAfDA7ZmedMXUsAd3PHTkBQcQ",
+    "token_type": "Bearer",
+    "app_id": "APP-80W284485P519543T",
+    "expires_in": 30785,
+    "nonce": "2025-11-21T10:04:29ZwNvuflo6oR7FygXNZPCYOXT5ROMGuS4J_Vwc3OdoKt4"
+}
+{
+    "scope": "https://uri.paypal.com/services/payments/futurepayments https://uri.paypal.com/services/invoicing https://uri.paypal.com/services/vault/payment-tokens/read https://uri.paypal.com/services/disputes/read-buyer https://uri.paypal.com/services/payments/realtimepayment https://uri.paypal.com/services/disputes/update-seller https://uri.paypal.com/services/payments/payment/authcapture openid https://uri.paypal.com/services/disputes/read-seller Braintree:Vault https://uri.paypal.com/services/payments/refund https://api.paypal.com/v1/vault/credit-card https://api.paypal.com/v1/payments/.* https://uri.paypal.com/payments/payouts https://uri.paypal.com/services/vault/payment-tokens/readwrite https://api.paypal.com/v1/vault/credit-card/.* https://uri.paypal.com/services/subscriptions https://uri.paypal.com/services/applications/webhooks",
+    "access_token": "A21AAK2nb1xn3jUlt7hvuCFLHu9PgEkEbLr1q41cbRVI_qMaum1EWSLmMuNkvX9_BSo7c_ZAxAfDA7ZmedMXUsAd3PHTkBQcQ",
+    "token_type": "Bearer",
+    "app_id": "APP-80W284485P519543T",
+    "expires_in": 30785,
+    "nonce": "2025-11-21T10:04:29ZwNvuflo6oR7FygXNZPCYOXT5ROMGuS4J_Vwc3OdoKt4"
+}
+***********
+A21AAK2nb1xn3jUlt7hvuCFLHu9PgEkEbLr1q41cbRVI_qMaum1EWSLmMuNkvX9_BSo7c_ZAxAfDA7ZmedMXUsAd3PHTkBQcQ
+***********
+]]></system-out>
+  </testcase>
+  <testcase name="getProtectedResource" classname="com.test.e2eTest.Oauth2TestCase" time="1.979">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://api-m.sandbox.paypal.com/v1/invoicing/invoices?page=3&page_size=4&total_count_requiredpage=true
+Proxy:			<none>
+Request params:	<none>
+Query params:	page=3
+				page_size=4
+				total_count_requiredpage=true
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Connection: keep-alive
+Content-Type: application/json
+Server: nginx
+Access-Control-Expose-Headers: Server-Timing
+Cache-Control: max-age=0, no-cache, no-store, must-revalidate
+Paypal-Debug-Id: f844657e4a0d9
+Server-Timing: traceparent;desc="00-0000000000000000000f844657e4a0d9-8a27d06501a6e5dc-01"
+HTTP_X_PP_AZ_LOCATOR: ccg18.slc
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Accept-Ranges: none
+Via: 1.1 varnish, 1.1 varnish
+content-encoding: gzip
+Edge-Control: max-age=0
+Date: Fri, 21 Nov 2025 10:31:25 GMT
+X-Served-By: cache-qpg120085-QPG, cache-maa10243-MAA
+X-Cache: MISS, MISS
+X-Cache-Hits: 0, 0
+X-Timer: S1763721085.857617,VS0,VE931
+Vary: Accept-Encoding
+transfer-encoding: chunked
+
+{
+    "invoices": [
+        
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices?page=3&page_size=4&total_count_required=false",
+            "method": "GET"
+        },
+        {
+            "rel": "prev",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices?page=2&page_size=4&total_count_required=false",
+            "method": "GET"
+        }
+    ]
+}
+Response .. {
+    "invoices": [
+        
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices?page=3&page_size=4&total_count_required=false",
+            "method": "GET"
+        },
+        {
+            "rel": "prev",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices?page=2&page_size=4&total_count_required=false",
+            "method": "GET"
+        }
+    ]
+}
+methodName .. GET
+Request method:	GET
+Request URI:	https://api-m.sandbox.paypal.com/v1/invoicing/invoices?page=3&page_size=4&total_count_requiredpage=true
+Proxy:			<none>
+Request params:	<none>
+Query params:	page=3
+				page_size=4
+				total_count_requiredpage=true
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Connection: keep-alive
+Content-Type: application/json
+Server: nginx
+Access-Control-Expose-Headers: Server-Timing
+Cache-Control: max-age=0, no-cache, no-store, must-revalidate
+Paypal-Debug-Id: f700072420978
+Server-Timing: traceparent;desc="00-0000000000000000000f700072420978-8a773c12f0d04588-01"
+HTTP_X_PP_AZ_LOCATOR: ccg18.slc
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Accept-Ranges: none
+Via: 1.1 varnish, 1.1 varnish
+content-encoding: gzip
+Edge-Control: max-age=0
+Date: Fri, 21 Nov 2025 10:31:26 GMT
+X-Served-By: cache-qpg1276-QPG, cache-maa10220-MAA
+X-Cache: MISS, MISS
+X-Cache-Hits: 0, 0
+X-Timer: S1763721086.863330,VS0,VE888
+Vary: Accept-Encoding
+transfer-encoding: chunked
+
+{
+    "invoices": [
+        
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices?page=3&page_size=4&total_count_required=false",
+            "method": "GET"
+        },
+        {
+            "rel": "prev",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices?page=2&page_size=4&total_count_required=false",
+            "method": "GET"
+        }
+    ]
+}
+All methods are GET ✅
+]]></system-out>
+  </testcase>
+  <testcase name="afterUpdateListUsers_TC_004" classname="com.test.e2eTest.UserTestCases" time="0.51">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 86c6dd17429182a23bf94a3fa19970f8d207c73ff31f3c89b4331324569fb6ff
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Fri, 21 Nov 2025 10:31:27 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"a928b494ea0651df932135d76fcea320"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-links-current: https://gorest.co.in/public/v2/users?page=1
+x-links-next: https://gorest.co.in/public/v2/users?page=2
+x-links-previous: 
+x-pagination-limit: 10
+x-pagination-page: 1
+x-pagination-pages: 298
+x-pagination-total: 2977
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 1
+x-request-id: 397f0d77-d7f3-4ce9-8307-f1c94c788a42
+x-runtime: 0.077942
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rER9YP4XfeUqMbVxdQLoz28O4cjyEWj3jbBi%2Bwk6Gr02QLaFqtFBRlJCEcCt54ozoW5ZwEea9mT3SW%2B%2Bemy6TK7GwL5pZMPz%2BJw%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9a1f84795bf4a3ee-SIN
+alt-svc: h3=":443"; ma=86400
+
+[
+    {
+        "id": 8257266,
+        "name": "QA engineeer",
+        "email": "Test0.5671227527767636Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258374,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.004921529837825012Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258362,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.8471396814393926Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258341,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.41597643490885594Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258333,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.32970412710526176Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258284,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.40985251382886045Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258283,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.7139620364322244Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258282,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.5635729580928183Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258279,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.1553661804526989Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258278,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.9721555216313044Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
+User list Response ....:[
+    {
+        "id": 8257266,
+        "name": "QA engineeer",
+        "email": "Test0.5671227527767636Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258374,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.004921529837825012Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258362,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.8471396814393926Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258341,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.41597643490885594Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258333,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.32970412710526176Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258284,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.40985251382886045Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258283,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.7139620364322244Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258282,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.5635729580928183Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258279,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.1553661804526989Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258278,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.9721555216313044Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
+]]></system-out>
+  </testcase>
+  <testcase name="createUser_TC_001" classname="com.test.e2eTest.UserTestCases" time="0.403">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 86c6dd17429182a23bf94a3fa19970f8d207c73ff31f3c89b4331324569fb6ff
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Tenali Ramakrishna",
+    "gender": "male",
+    "email": "Tenali0.8638607347326885Ramakrishna@gmail.com",
+    "status": "active"
+}
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Tenali Ramakrishna",
+    "gender": "male",
+    "email": "Tenali0.8638607347326885Ramakrishna@gmail.com",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Fri, 21 Nov 2025 10:31:27 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 132
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"ba2ffc4ae04879252d78d8f318d8532a"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8258405
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 89
+x-ratelimit-reset: 2
+x-request-id: 941f1cd3-066b-49ae-8a7a-217545c1872d
+x-runtime: 0.108349
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3vLrIOF4K9oCB2vCL1%2FnTYo3uG3vHtCMVdrmrjjjFX0kkeQc8g8EdRpPlLAJOyT5O%2BagbFD2XbLPNaC%2FnxP0VDLh0iJcjnz30ywUoA%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9a1f847c5afbfd2e-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8258405,
+    "name": "Tenali Ramakrishna",
+    "email": "Tenali0.8638607347326885Ramakrishna@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+Response ....:{
+    "id": 8258405,
+    "name": "Tenali Ramakrishna",
+    "email": "Tenali0.8638607347326885Ramakrishna@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="listUsers_TC_002" classname="com.test.e2eTest.UserTestCases" time="0.483">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 86c6dd17429182a23bf94a3fa19970f8d207c73ff31f3c89b4331324569fb6ff
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Fri, 21 Nov 2025 10:31:28 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"7dd18339a36b0904e09f28a09ffa7ea8"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-links-current: https://gorest.co.in/public/v2/users?page=1
+x-links-next: https://gorest.co.in/public/v2/users?page=2
+x-links-previous: 
+x-pagination-limit: 10
+x-pagination-page: 1
+x-pagination-pages: 298
+x-pagination-total: 2978
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 2
+x-request-id: 37c2bbff-a4a0-47ff-a066-5e38ede25d24
+x-runtime: 0.079472
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ickRhJsZGdJFcJCotDEIHrLmqiq2Yoa2WrJsf2%2FYVI9MKVdEveH9tSPGvO3FUwQwLxfjUgnwunb8yJuJG5vcePcc9iJ7vUhGmDYySA%3D%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9a1f847edf3187ef-SIN
+alt-svc: h3=":443"; ma=86400
+
+[
+    {
+        "id": 8258405,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.8638607347326885Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8257266,
+        "name": "QA engineeer",
+        "email": "Test0.5671227527767636Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258374,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.004921529837825012Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258362,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.8471396814393926Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258341,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.41597643490885594Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258333,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.32970412710526176Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258284,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.40985251382886045Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258283,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.7139620364322244Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258282,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.5635729580928183Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258279,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.1553661804526989Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
+User list Response ....:[
+    {
+        "id": 8258405,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.8638607347326885Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8257266,
+        "name": "QA engineeer",
+        "email": "Test0.5671227527767636Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258374,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.004921529837825012Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258362,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.8471396814393926Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258341,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.41597643490885594Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258333,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.32970412710526176Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258284,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.40985251382886045Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258283,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.7139620364322244Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258282,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.5635729580928183Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8258279,
+        "name": "Tenali Ramakrishna",
+        "email": "Tenali0.1553661804526989Ramakrishna@gmail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
+]]></system-out>
+  </testcase>
+  <testcase name="updateUser_TC_003" classname="com.test.e2eTest.UserTestCases" time="0.476">
+    <system-out><![CDATA[Request method:	PUT
+Request URI:	https://gorest.co.in/public/v2/users/8257266
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 86c6dd17429182a23bf94a3fa19970f8d207c73ff31f3c89b4331324569fb6ff
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "QA engineeer",
+    "gender": "male",
+    "email": "Test0.0026469088749103697Ramakrishna@gmail.com",
+    "status": "active"
+}
+Request method:	PUT
+Request URI:	https://gorest.co.in/public/v2/users/8257266
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=[ BLACKLISTED ]
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "QA engineeer",
+    "gender": "male",
+    "email": "Test0.0026469088749103697Ramakrishna@gmail.com",
+    "status": "active"
+}
+User list Response ....:{
+    "email": "Test0.0026469088749103697Ramakrishna@gmail.com",
+    "name": "QA engineeer",
+    "gender": "male",
+    "status": "active",
+    "id": 8257266
+}
+]]></system-out>
+  </testcase>
+</testsuite>

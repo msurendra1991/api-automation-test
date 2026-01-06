@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="1.774">
+    <properties></properties>
+
+
+
+            <testcase
+                name="restTest_001"
+                time="1.774"
+                classname="com.test.e2eTest.APIKeyAuthentication">
+            </testcase>
+</testsuite>

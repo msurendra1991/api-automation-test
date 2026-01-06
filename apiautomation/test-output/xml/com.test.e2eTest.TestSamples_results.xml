@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.441">
+    <properties></properties>
+
+
+
+            <testcase
+                name="restTest_001"
+                time="0.441"
+                classname="com.test.e2eTest.TestSamples">
+            </testcase>
+</testsuite>

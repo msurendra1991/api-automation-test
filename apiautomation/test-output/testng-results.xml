@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-21T16:51:23 IST" name="Default suite" finished-at="2025-11-21T16:51:28 IST" duration-ms="4583">
+    <groups>
+    </groups>
+    <test started-at="2025-11-21T16:51:23 IST" name="Default test" finished-at="2025-11-21T16:51:28 IST" duration-ms="4583">
+      <class name="com.test.e2eTest.BearerAuthorization">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:23 IST" name="beforeClass" finished-at="2025-11-21T16:51:23 IST" duration-ms="440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="listUsers_TC_006()[pri:0, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:24 IST" name="listUsers_TC_006" finished-at="2025-11-21T16:51:25 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- listUsers_TC_006 -->
+        <test-method signature="authorization_TC_001()[pri:1, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:25 IST" name="authorization_TC_001" finished-at="2025-11-21T16:51:26 IST" duration-ms="625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_001 -->
+        <test-method signature="authorization_TC_002()[pri:2, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:26 IST" name="authorization_TC_002" finished-at="2025-11-21T16:51:26 IST" duration-ms="679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_002 -->
+        <test-method signature="authorization_TC_003()[pri:3, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:26 IST" name="authorization_TC_003" finished-at="2025-11-21T16:51:27 IST" duration-ms="365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_003 -->
+        <test-method signature="authorization_TC_004()[pri:4, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:27 IST" name="authorization_TC_004" finished-at="2025-11-21T16:51:27 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_004 -->
+        <test-method signature="authorization_TC_005()[pri:5, instance:com.test.e2eTest.BearerAuthorization@61322f9d]" started-at="2025-11-21T16:51:27 IST" name="authorization_TC_005" finished-at="2025-11-21T16:51:28 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authorization_TC_005 -->
+      </class> <!-- com.test.e2eTest.BearerAuthorization -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
